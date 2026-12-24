@@ -1,17 +1,17 @@
 class Scy < Formula
   desc "Scalary CLI"
   homepage "https://scalary.com"
-  version "0.0.54"
+  version "0.0.55"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://scalary-binary-releases.s3.us-east-1.amazonaws.com/scy/0.0.54/scy-0.0.54-darwin-arm64.zip"
-      sha256 "7c974b833c91e46a4d42026186b7e2b759155122d49f73729d9b82da69c0f559"
+      url "https://scalary-binary-releases.s3.us-east-1.amazonaws.com/scy/0.0.55/scy-0.0.55-darwin-arm64.zip"
+      sha256 "1f5e992690009ec58e6a50d76fe4508824c19797c39502e8153942fb7702f75d"
     end
     on_intel do
-      url "https://scalary-binary-releases.s3.us-east-1.amazonaws.com/scy/0.0.54/scy-0.0.54-darwin-amd64.zip"
-      sha256 "f0b5cc4c6e955bda4490b4bff5460737cabb6954ab1f8553e2f54519fca81896"
+      url "https://scalary-binary-releases.s3.us-east-1.amazonaws.com/scy/0.0.55/scy-0.0.55-darwin-amd64.zip"
+      sha256 "f0dcc9567f6d2df404f6d1f8f34effcc0319cb69b4bc2a5ee1ba9cee3dfbb080"
     end
   end
 
